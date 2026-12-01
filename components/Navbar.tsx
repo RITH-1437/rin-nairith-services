@@ -174,7 +174,7 @@ export default function Navbar() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line text-fg lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-line text-fg transition-all duration-200 hover:border-lime/50 hover:bg-lime/5 active:scale-95 lg:hidden"
           >
             {open ? (
               <X aria-hidden="true" className="h-5 w-5" />

@@ -26,7 +26,7 @@ function SocialIconLink({
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
       aria-label={`${name} on ${link.label}`}
-      className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line text-fgMuted transition-colors hover:border-lime/50 hover:text-lime"
+      className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-line text-fgMuted transition-colors hover:border-lime/50 hover:text-lime"
     >
       <Icon className="h-4 w-4" aria-hidden="true" />
     </a>

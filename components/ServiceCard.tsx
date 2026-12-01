@@ -8,7 +8,7 @@ interface ServiceCardProps {
 export default function ServiceCard({ service }: ServiceCardProps) {
   const Icon = service.icon;
   return (
-    <div className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-panel p-6 transition-all duration-300 hover:-translate-y-1 hover:border-lime/40 hover:shadow-[0_0_24px_rgba(183,255,60,0.08)]">
+    <div className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-panel p-6 transition-all duration-300 hover:-translate-y-1 hover:border-lime/40 hover:shadow-[0_0_24px_rgba(183,255,60,0.08)] focus-within:-translate-y-1 focus-within:border-lime/50">
       <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-md border border-lime/30 bg-lime/10 text-lime transition-colors duration-300 group-hover:bg-lime/20">
         <Icon aria-hidden="true" className="h-6 w-6" strokeWidth={1.6} />
       </div>

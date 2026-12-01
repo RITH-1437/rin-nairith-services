@@ -285,7 +285,7 @@ export default function ProjectCard({ project }: { project: Project }) {
                         type="button"
                         onClick={close}
                         aria-label="Close project details"
-                        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-line text-fgMuted transition-colors hover:border-lime/50 hover:text-fg"
+                        className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line text-fgMuted transition-colors hover:border-lime/50 hover:text-fg"
                       >
                         <X aria-hidden="true" className="h-5 w-5" />
                       </button>

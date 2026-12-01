@@ -24,7 +24,7 @@ export default function ProcessStep({
           />
         ) : null}
       </div>
-      <div className="pb-10">
+      <div className={isLast ? undefined : "pb-10"}>
         <h3 className="text-lg font-semibold text-fg">{title}</h3>
         <p className="mt-1.5 text-sm leading-relaxed text-fgMuted">
           {description}

@@ -30,7 +30,7 @@ export default function Faq() {
                     aria-controls={`faq-panel-${faq.id}`}
                     id={`faq-button-${faq.id}`}
                     onClick={() => setOpenIndex(open ? null : i)}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors hover:bg-lime/5"
+                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors hover:bg-lime/5 active:bg-lime/10"
                   >
                     <span className="text-sm font-medium text-fg sm:text-base">
                       {faq.question}

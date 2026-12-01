@@ -34,7 +34,7 @@ export default function FloatingCta() {
       aria-label="Start a project with 2Brothers Services"
       aria-hidden={!visible}
       tabIndex={visible ? undefined : -1}
-      className={`fixed bottom-5 right-1/2 z-40 flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-lime px-6 py-3 text-sm font-semibold text-bg shadow-lg shadow-black/40 transition-all duration-200 hover:scale-105 md:hidden ${
+      className={`fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-lime px-6 py-3 text-sm font-semibold text-bg shadow-lg shadow-black/40 transition-all duration-200 hover:scale-105 active:scale-100 md:hidden ${
         visible
           ? "translate-y-0 opacity-100"
           : "pointer-events-none translate-y-24 opacity-0"

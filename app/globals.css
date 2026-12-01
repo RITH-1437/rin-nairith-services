@@ -16,7 +16,7 @@
   --line-strong: rgba(183, 255, 60, 0.34);
   --fg: 240 243 236;
   --fg-muted: 154 164 154;
-  --fg-faint: 109 118 104;
+  --fg-faint: 122 132 116;
   --accent: 183 255 60;
   --accent-strong: 203 255 112;
   --accent-dim: 101 163 13;
@@ -33,7 +33,7 @@
   --line-strong: rgba(101, 163, 13, 0.4);
   --fg: 11 14 9;
   --fg-muted: 70 80 63;
-  --fg-faint: 122 130 112;
+  --fg-faint: 92 100 84;
   --accent: 101 163 13;
   --accent-strong: 77 124 15;
   --accent-dim: 77 158 42;
@@ -110,6 +110,10 @@
   /* Buttons */
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-medium transition-all duration-200;
+  }
+
+  .btn:active {
+    transform: translateY(1px);
   }
 
   .btn-primary {
